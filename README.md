@@ -12,7 +12,7 @@ A make.fun entry for [Sum up 5 December's world news in one image](https://make.
 - **Pakistan: hostages taken at Reko Diq mine** — separatists seize dozens of workers at the copper-gold mine.
 - **Russian attacks on Ukraine kill at least 12** — overnight drones and missiles hit Kyiv and the Kaniv dam.
 - **China samples asteroid Kamoʻoalewa** — Tianwen-2 collects its first samples from the near-Earth asteroid.
-- **Gunmen kill at least 30 in Nigeria** — three days of attacks on villages in Plateau state; toll as reported on 5 December.
+- **Gunmen kill at least 72 in Nigeria** — three days of attacks on villages in Plateau state; toll as reported on 5 December (Amnesty International).
 - **U.S. executes Fort Hood gunman** — Nidal Hasan put to death by firing squad, the first U.S. military execution in 65 years.
 
 ## How it works
