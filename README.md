@@ -8,19 +8,20 @@ A make.fun entry for [Sum up 5 December's world news in one image](https://make.
 
 ## The day's stories
 
-- **China: tunnel fire kills 26 in Fujian** — truck fire in a highway tunnel in Fujian province.
-- **Pakistan: hostages taken at Reko Diq mine** — separatists take 30 hostages at the copper-gold mine.
-- **Blast at Russian nuclear centre kills five** — explosion at the Sarov nuclear research centre.
-- **U.S. F-16 crashes near Strait of Hormuz** — pilot rescued after the jet crashes near Oman.
-- **Russian attacks on Ukraine kill at least 12** — overnight drones and missiles hit Kyiv and Kaniv.
-- **China samples asteroid Kamoʻoalewa** — Tianwen-2 collects samples from near-Earth asteroid.
+- **China: tunnel fire kills 26 in Fujian** — truck fire traps a bus in the Jikeng tunnel; first reported on 5 December.
+- **Pakistan: hostages taken at Reko Diq mine** — separatists seize dozens of workers at the copper-gold mine.
+- **Russian attacks on Ukraine kill at least 12** — overnight drones and missiles hit Kyiv and the Kaniv dam.
+- **China samples asteroid Kamoʻoalewa** — Tianwen-2 collects its first samples from the near-Earth asteroid.
+- **Gambia votes for president** — Barrow seeks a third term; voters cast marbles.
+- **MI6 warns of AI peril** — spy chief Metreweli warns of cyber disruption ahead.
 
 ## How it works
 
 `main.ts` (Node 22, standard library only) checks `entry.png` is a whole PNG
-within the gate limits (1024×1024, at most 1 MiB, ending in IEND) and copies it
-byte for byte to the output directory. No network, no clock, no randomness:
-two runs write identical bytes.
+within the gate limits (1024×1024, at most 1 MiB): it walks every PNG chunk,
+verifying each chunk's length and CRC32, with IHDR first and IEND last. It
+then copies the file byte for byte to the output directory. No network, no
+clock, no randomness: two runs write identical bytes.
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
